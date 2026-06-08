@@ -1,0 +1,11 @@
+streamlit
+transformers
+torch
+PyPDF2
+python-docx
+nltk
+pandas
+fpdf
+plotly
+wordcloud
+scikit-learn
